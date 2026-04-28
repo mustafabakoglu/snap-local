@@ -1,0 +1,35 @@
+{
+  "name": "snap-local",
+  "version": "1.0.0",
+  "description": "Create a ready-to-run Playwright screenshot script for localhost product shots",
+  "type": "module",
+  "main": "bin/cli.js",
+  "bin": {
+    "snap-local": "./bin/cli.js"
+  },
+  "scripts": {
+    "check": "node bin/cli.js --help"
+  },
+  "keywords": [
+    "screenshot",
+    "playwright",
+    "localhost",
+    "readme-screenshot",
+    "product-screenshot",
+    "frontend",
+    "developer-tools"
+  ],
+  "author": "mustafabakoglu",
+  "license": "MIT",
+  "homepage": "https://github.com/mustafabakoglu/snap-local#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mustafabakoglu/snap-local.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mustafabakoglu/snap-local/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
